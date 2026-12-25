@@ -93,24 +93,7 @@ Documents folder (exact name: `RomFS.img`).
 
 ## Tested games
 
-| Game | Status |
-| --- | --- |
-| A Short Hike | ✅ Builds and runs flawlessly |
-| OMORI | ✅ Builds and runs; update applied (v1.0.2) |
-| Pokémon Legends: Arceus | ✅ 60 FPS on A16 (iPhone 15) |
-| Another Crab's Treasure | ✅ Builds and runs with split RomFS |
-| Wild West Crops | ✅ 60 FPS on iPhone 15 |
-| Mario Kart 8 Deluxe | ✅ Split RomFS + DLC, steady 60 FPS on screen (30 + frame gen), ~1 GB RAM on A16; long first shader compile, serious heat; also 60 FPS on iPhone 13 base |
-| PAYDAY 2 | ✅ working (update 1.1.0). Fixed by increasing the memory region from 16 GB to 20 GB in the IPA (no env.txt needed) |
-| God Eater 3 | ✅ working, 32-60 FPS on iPhone 13 base (update 2.5.1) |
-| Borderlands GOTY | ✅ working, 60 FPS on iPhone 17 |
-
-The fork also adds A16 support tested with **Metroid Dread**,
-**Breath of the Wild** (needs the Increased Memory Limit capability when
-signing), and **Until Then**. For hundreds more games, see
-[NXNative's tested list](https://github.com/mianmuhammadse/nxnative-nobc/blob/no-bc/dm/games/README.md#games)
-and the [Community Game Compatibility List](https://heyflorin.github.io/nx-game-list/).
-Compatibility depends on NXNative and your device.
+None yet — NX2Forge is new. First results welcome.
 
 ## ⚠️ Security notes
 
